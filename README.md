@@ -1,0 +1,1 @@
+﻿<img src="./Diagrams/sha-256.svg">
